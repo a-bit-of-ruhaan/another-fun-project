@@ -5,7 +5,7 @@ import Avatar from "./components/Avatar.jsx";
 import Cake from "./components/Cake.jsx";
 import Letter from "./components/Letter.jsx";
 
-const BG_MUSIC_URL = "PLACEHOLDER_BIRTHDAY_MUSIC.mp3";
+const BG_MUSIC_URL = "/assets/sound/bday.mp3";
 const SWOOSH_SFX_URL = "PLACEHOLDER_SWOOSH_SOUND.mp3";
 const PRE_LIGHT_MESSAGES = [
   "Someone special has a candle to light…",
